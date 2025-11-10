@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - AlishStore</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header-section">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <div class="logo-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <span class="logo-text">AlishStore</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="products.html">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="cart.html">Cart</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <div class="currency-selector-wrapper">
+                                <select id="currencySelector" class="currency-selector">
+                                    <option value="USD">🇺🇸 USD</option>
+                                    <option value="EUR">🇪🇺 EUR</option>
+                                    <option value="GBP">🇬🇧 GBP</option>
+                                    <option value="JPY">🇯🇵 JPY</option>
+                                    <option value="KZT">🇰🇿 KZT</option>
+                                    <option value="RUB">🇷🇺 RUB</option>
+                                    <option value="CNY">🇨🇳 CNY</option>
+                                    <option value="AED">🇦🇪 AED</option>
+                                </select>
+                                <i class="fas fa-chevron-down currency-icon"></i>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>Discover premium tech at unbeatable prices</p>
+            <div class="currency-badge mt-3">
+                <i class="fas fa-globe"></i>
+                <span>Showing prices in <span class="current-currency">USD</span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section py-5">
+        <div class="container">
+            <!-- Filter Buttons -->
+            <div class="filter-buttons text-center mb-4">
+                <button class="btn btn-outline-primary filter-btn active" data-filter="all">All Products</button>
+                <button class="btn btn-outline-primary filter-btn" data-filter="laptop">Laptops</button>
+                <button class="btn btn-outline-primary filter-btn" data-filter="phone">Smartphones</button>
+                <button class="btn btn-outline-primary filter-btn" data-filter="accessory">Accessories</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="row g-4" id="productsGrid">
+                <!-- Product 1 -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="laptop">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=300&fit=crop" alt="MacBook Pro">
+                        <div class="product-info">
+                            <h5>MacBook Pro 16"</h5>
+                            <p class="product-description">M2 Pro chip, 16GB RAM, 512GB SSD</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price" data-original-price="2499">$2,499</span>
+                                <button class="btn btn-primary btn-sm add-to-cart" data-product="MacBook Pro 16" data-price="2499">
+                                    <i class="fas fa-cart-plus"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="phone">
+                    <div class="product-card">
+                        <img src="https://cdn.shopify.com/s/files/1/0272/4170/9591/files/ip15_cg_0003_P1006664_586a5ef6-2861-45b0-9af2-7ec74f443054_600x600.jpg?v=1705502667" alt="iPhone 15 Pro">
+                        <div class="product-info">
+                            <h5>iPhone 15 Pro</h5>
+                            <p class="product-description">256GB, Titanium Blue</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price" data-original-price="1199">$1,199</span>
+                                <button class="btn btn-primary btn-sm add-to-cart" data-product="iPhone 15 Pro" data-price="1199">
+                                    <i class="fas fa-cart-plus"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="accessory">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop" alt="Wireless Headphones">
+                        <div class="product-info">
+                            <h5>Sony WH-1000XM5</h5>
+                            <p class="product-description">Noise cancelling, 30h battery</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price" data-original-price="399">$399</span>
+                                <button class="btn btn-primary btn-sm add-to-cart" data-product="Sony WH-1000XM5" data-price="399">
+                                    <i class="fas fa-cart-plus"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="laptop">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=400&h=300&fit=crop" alt="Dell XPS 15">
+                        <div class="product-info">
+                            <h5>Dell XPS 15</h5>
+                            <p class="product-description">Intel i7, 16GB RAM, 1TB SSD</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price" data-original-price="1899">$1,899</span>
+                                <button class="btn btn-primary btn-sm add-to-cart" data-product="Dell XPS 15" data-price="1899">
+                                    <i class="fas fa-cart-plus"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="phone">
+                    <div class="product-card">
+                        <img src="https://www.jibalzone.com/media/6349/conversions/65a65ad7c0d01_sm-s928_galaxys24ultra_devicepenback_titaniumgray_231106-slider.jpg" alt="Samsung Galaxy S24">
+                        <div class="product-info">
+                            <h5>Samsung Galaxy S24 Ultra</h5>
+                            <p class="product-description">512GB, Phantom Black</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price" data-original-price="1299">$1,299</span>
+                                <button class="btn btn-primary btn-sm add-to-cart" data-product="Samsung Galaxy S24 Ultra" data-price="1299">
+                                    <i class="fas fa-cart-plus"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="accessory">
+                    <div class="product-card">
+                        <img src="https://www.androidauthority.com/wp-content/uploads/2023/09/Apple-Watch-Series-9-Pink-Face-1-scaled.jpg" alt="Smart Watch">
+                        <div class="product-info">
+                            <h5>Apple Watch Series 9</h5>
+                            <p class="product-description">GPS + Cellular, 45mm</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price" data-original-price="529">$529</span>
+                                <button class="btn btn-primary btn-sm add-to-cart" data-product="Apple Watch Series 9" data-price="529">
+                                    <i class="fas fa-cart-plus"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="laptop">
+                    <div class="product-card">
+                        <img src="https://www.digitaltrends.com/wp-content/uploads/2023/03/asus-rog-zephyrus-m16-review-04.jpg?fit=1500%2C1001&p=1" alt="ASUS ROG">
+                        <div class="product-info">
+                            <h5>ASUS ROG Strix G16</h5>
+                            <p class="product-description">RTX 4070, Intel i9, 32GB RAM</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price" data-original-price="2199">$2,199</span>
+                                <button class="btn btn-primary btn-sm add-to-cart" data-product="ASUS ROG Strix G16" data-price="2199">
+                                    <i class="fas fa-cart-plus"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="accessory">
+                    <div class="product-card">
+                        <img src="https://i.rtings.com/assets/products/hsM4Rq8v/bose-quietcomfort-45-qc45-wireless/design-medium.jpg?format=auto" alt="Headphones">
+                        <div class="product-info">
+                            <h5>Bose QuietComfort 45</h5>
+                            <p class="product-description">Wireless, Noise cancelling</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price" data-original-price="329">$329</span>
+                                <button class="btn btn-primary btn-sm add-to-cart" data-product="Bose QuietComfort 45" data-price="329">
+                                    <i class="fas fa-cart-plus"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="phone">
+                    <div class="product-card">
+                        <img src="https://images.hothardware.com/contentimages/article/3369/content/small_Pixel-8-5.jpg" alt="Google Pixel">
+                        <div class="product-info">
+                            <h5>Google Pixel 8 Pro</h5>
+                            <p class="product-description">256GB, Obsidian</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price" data-original-price="999">$999</span>
+                                <button class="btn btn-primary btn-sm add-to-cart" data-product="Google Pixel 8 Pro" data-price="999">
+                                    <i class="fas fa-cart-plus"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="cartToast" class="toast" role="alert">
+            <div class="toast-header">
+                <i class="fas fa-check-circle text-success me-2"></i>
+                <strong class="me-auto">Success</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body">
+                Product added to cart!
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="logo-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <span class="logo-text">AlishStore</span>
+                    </div>
+                    <p>Your trusted destination for premium tech products and accessories.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contact Us</h5>
+                    <p><i class="fas fa-envelope me-2"></i> info@alishstore.com</p>
+                    <p><i class="fas fa-phone me-2"></i> +1 (555) 123-4567</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2024 AlishStore. All rights reserved. | Exchange rates updated hourly</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
